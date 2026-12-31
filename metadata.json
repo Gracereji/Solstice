@@ -1,0 +1,6 @@
+{
+  "name": "Terra Match",
+  "description": "A serene, minimalist 6x6 puzzle matcher game with geometric nature icons, smooth cascade animations, combo multipliers, and local high score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
